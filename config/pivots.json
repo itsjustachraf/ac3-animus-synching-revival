@@ -1,0 +1,22 @@
+{
+  "access_key": "cYoqGd4f",
+  "dns_overrides": {
+    "onlineconfigservice.ubi.com": "{ICS_IP}"
+  },
+  "online_config": {
+    "SandboxUrlPS3": "prudp:/address={ICS_IP};port={RV_PORT}",
+    "SandboxUrlPrivPS3": "prudp:/address={ICS_IP};port={RV_PORT}",
+    "TrackingSandboxURLPS3": "prudp:/address={ICS_IP};port={RV_PORT}",
+    "ANIMUSSYNCHING_ENABLED": "1",
+    "PassportKillSwitch": "0",
+    "PLAYER_PROGRESSION_UPDATES_ENABLED": "1",
+    "SKIP_AWARDS_SYNC": "1",
+    "SKIP_FRIENDS_SYNC": "1",
+    "SKIP_LOCAL_CODE_SYNC": "1",
+    "TRACKING_ENABLED": "0",
+    "PLAYERSTATS_ENABLED": "0",
+    "PLAYERSTATS_WRITESTATS_ENABLED": "0",
+    "PLAYERSTATS_STATISTICS_FETCH_ENABLED": "0",
+    "PLAYERSTATS_LEADERBOARD_FETCH_ENABLED": "0"
+  }
+}

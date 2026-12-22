@@ -1,0 +1,29 @@
+# game files
+dump/
+*.self
+*.elf
+
+# IDA
+*.i64
+*.idb
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+
+# logs and saves (they have your PSN ID in them)
+captures/
+data/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# editors
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
